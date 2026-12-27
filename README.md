@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./pepite-banner.svg" alt="Pépite, espace de suivi personnel" width="100%">
+  <a href="https://dimitrirolland.github.io/PEPITE/"><img src="./pepite-banner.svg" alt="Découvrir le site Pépite" width="100%"></a>
   <p>
     <a href="https://dimitrirolland.github.io/PEPITE/">Découvrir Pépite</a> ·
     <a href="https://dimitrirolland.github.io/PEPITE/privacy.html">Confidentialité</a>
