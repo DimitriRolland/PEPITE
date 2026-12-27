@@ -1,0 +1,49 @@
+@font-face{font-family:GoogleSansFlex;src:url('./google-sans-flex.ttf') format('truetype');font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--bg:#0e121c;--panel:#171d29;--text:#eef1f7;--muted:#aab5c7;--gold:#e7bc58;--line:#30394a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:radial-gradient(ellipse at 80% 5%,#29251d 0,transparent 28%),var(--bg);color:var(--text);font:400 16px/1.6 GoogleSansFlex,system-ui,sans-serif}
+.wrap{width:min(1120px,calc(100% - 44px));margin-inline:auto}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:5px}
+.top{position:sticky;top:0;z-index:5;background:#0e121cef;border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}
+.nav,.brand,nav,.actions,.foot{display:flex;align-items:center}
+.nav{justify-content:space-between;gap:20px;min-height:76px}
+.brand{gap:10px;font-size:26px;font-weight:700;letter-spacing:-.05em}
+.brand img{width:39px;height:39px;object-fit:contain}
+nav{gap:24px;color:var(--muted);font-size:14px;font-weight:550}
+nav a:hover,footer a:hover{color:var(--gold)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:30px;min-height:440px;padding-block:60px}
+.eyebrow,.tag{font-size:12px;font-weight:650;letter-spacing:.13em;text-transform:uppercase}
+.eyebrow{color:var(--gold)}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.16;letter-spacing:-.04em}
+h1{font-size:clamp(36px,5.5vw,68px);font-weight:750;margin:15px 0 20px}
+h1 em{font-style:normal;color:var(--gold)}
+.lead{color:var(--muted);font-size:clamp(16px,2vw,20px);max-width:620px}
+.actions{gap:12px;flex-wrap:wrap;margin-top:25px}
+.primary,.secondary{padding:11px 18px;border-radius:12px;font-size:15px;font-weight:650}
+.primary{background:var(--gold);color:#17130a}
+.secondary{border:1px solid var(--line);background:var(--panel)}
+.visual{display:grid;place-items:center;min-height:310px}
+.glow-logo{width:min(72%,270px);height:auto;object-fit:contain;filter:drop-shadow(0 0 10px #ffffff90) drop-shadow(0 0 28px #ffffff55);animation:glow 5s ease-in-out infinite alternate}
+@keyframes glow{from{filter:drop-shadow(0 0 8px #ffffff70) drop-shadow(0 0 20px #ffffff35)}to{filter:drop-shadow(0 0 16px #ffffffb0) drop-shadow(0 0 38px #ffffff65)}}
+.section{padding-block:30px 42px;border-top:1px solid var(--line)}
+h2{font-size:clamp(27px,4vw,42px);font-weight:700;margin:7px 0 22px}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.card{grid-column:span 2;position:relative;padding:23px;background:linear-gradient(145deg,color-mix(in srgb,var(--accent) 12%,var(--panel)),var(--panel) 65%);border:1px solid color-mix(in srgb,var(--accent) 40%,var(--line));border-radius:20px;overflow:hidden}
+.card:nth-child(4),.card:nth-child(5){grid-column:span 3}
+.bank{--accent:#69dbad}.time{--accent:#e7bc58}.car{--accent:#ff7888}.invest{--accent:#b69aff}.loans{--accent:#66c5ff}
+.tag,.card h3{color:var(--accent)}
+.tag{font-size:10px;letter-spacing:.1em}
+.card h3,.steps h3{font-size:24px;margin:9px 0}
+.card p,.steps p,.note{color:var(--muted);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.steps article{border:1px solid var(--line);border-radius:18px;padding:20px;background:var(--panel)}
+.steps span{font-size:12px;color:var(--gold);font-weight:700}
+.note{margin-top:20px;padding:14px 18px;border-left:3px solid var(--gold);background:var(--panel);border-radius:0 10px 10px 0}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.foot{gap:20px;flex-wrap:wrap;justify-content:space-between;padding-block:22px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-block:32px;gap:20px}.visual{min-height:220px}.nav{flex-wrap:wrap;gap:4px;padding-block:12px}nav{gap:14px;font-size:13px;flex-wrap:wrap}.grid{grid-template-columns:1fr 1fr}.card,.card:nth-child(4),.card:nth-child(5){grid-column:span 1}.steps{grid-template-columns:1fr}}
+@media(max-width:490px){.grid{grid-template-columns:1fr}.wrap{width:calc(100% - 32px)}.card{padding:18px}.foot{gap:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.glow-logo{animation:none}}
